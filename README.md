@@ -1,3 +1,5 @@
+<img width="2000" height="600" alt="White Minimalist Profile LinkedIn Banner (1)" src="https://github.com/user-attachments/assets/36768f28-fba1-4b2d-be9a-ab5bb1be35f8" />
+
 # 💫 About Me:
 I am currently working on the a real state website and i am currently learning backend architecture and deployment .
 
